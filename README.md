@@ -1,16 +1,15 @@
-## Hi there 👋
+## Ola👋
 
-<!--
-**NETO4027Q/NETO4027Q** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Eu o Ozias, Sou programador Front End, atualmente estou aprendendo e criando alguns projetos com:
+<br>
+<br>
+- <img src="https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=HTML5&logoColor=white" alt="html-logo">
+- <img src="https://img.shields.io/badge/CSS-663399.svg?style=for-the-badge&logo=CSS&logoColor=white" alt="css-logo">
+- <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black" alt="javascript">
+<br>
+Busco oportunidade para estagiar e melhorar minhas habilidades pois tenho um sonho de seguir no ramo tecnológico.
+<br>
+Onde me achar:<br>
+<a href="www.linkedin.com/in/ozias-neto-022652417"> Linkedin</a>
+<br>
+<a href="https://www.instagram.com/oz_netto/"> oz_netto </a>
